@@ -1,0 +1,6 @@
+{
+  "name": "Ular Tangga — Etalase Digital & Biografi Proyek",
+  "description": "Etalase digital dan biografi pembuatan game web interaktif Ular Tangga yang ringan, responsif, dan langsung dimainkan di browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
